@@ -15,7 +15,7 @@ report.generate({
         }
     },
     customData: {
-        title: 'Run info',
+        title: 'Run test',
         data: [
             {label: 'Project', value: 'Custom project'},
             {label: 'Release', value: '1.2.3'},
