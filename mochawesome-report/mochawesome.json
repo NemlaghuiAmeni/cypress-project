@@ -5,9 +5,9 @@
     "passes": 2,
     "pending": 0,
     "failures": 0,
-    "start": "2020-11-21T17:46:50.760Z",
-    "end": "2020-11-21T17:47:20.932Z",
-    "duration": 30172,
+    "start": "2026-02-08T16:22:31.947Z",
+    "end": "2026-02-08T16:23:02.826Z",
+    "duration": 30879,
     "testsRegistered": 2,
     "passPercent": 100,
     "pendingPercent": 0,
@@ -18,7 +18,7 @@
   },
   "results": [
     {
-      "uuid": "99bdba6b-7cc4-42ec-8b1c-d9099d9412eb",
+      "uuid": "419f7ed3-96ac-46dc-8857-4dbdd2a8e461",
       "title": "",
       "fullFile": "cypress\\integration\\examples\\BDD\\ecommerce.feature",
       "file": "cypress\\integration\\examples\\BDD\\ecommerce.feature",
@@ -27,7 +27,7 @@
       "tests": [],
       "suites": [
         {
-          "uuid": "5d034a03-7272-4414-88cb-06a379dcb4c5",
+          "uuid": "fe8db32b-07be-4fa1-8535-c9940d389a99",
           "title": "End to end Ecommerce validation",
           "fullFile": "",
           "file": "",
@@ -38,7 +38,7 @@
               "title": "Ecommerce products delivery",
               "fullTitle": "End to end Ecommerce validation Ecommerce products delivery",
               "timedOut": null,
-              "duration": 16220,
+              "duration": 22111,
               "state": "passed",
               "speed": "slow",
               "pass": true,
@@ -47,8 +47,8 @@
               "context": null,
               "code": "const state = window.testState;\nreturn cy\n  .then(() => state.onStartScenario(scenario, indexedSteps))\n  .then(() =>\n    resolveAndRunBeforeHooks.call(this, scenario.tags, state.feature.name)\n  )\n  .then(() =>\n    indexedSteps.forEach(step =>\n      stepTest.call(this, state, step, rowData)\n    )\n  )\n  .then(() =>\n    resolveAndRunAfterHooks.call(this, scenario.tags, state.feature.name)\n  )\n  .then(() => state.onFinishScenario(scenario));",
               "err": {},
-              "uuid": "82a16132-1a06-4d19-9c62-7dcaa4616179",
-              "parentUUID": "5d034a03-7272-4414-88cb-06a379dcb4c5",
+              "uuid": "d91efa03-332e-48f6-962e-0d2cf62dd296",
+              "parentUUID": "fe8db32b-07be-4fa1-8535-c9940d389a99",
               "isHook": false,
               "skipped": false
             },
@@ -56,7 +56,7 @@
               "title": "Filling the form to shop",
               "fullTitle": "End to end Ecommerce validation Filling the form to shop",
               "timedOut": null,
-              "duration": 3297,
+              "duration": 2948,
               "state": "passed",
               "speed": "slow",
               "pass": true,
@@ -65,21 +65,21 @@
               "context": null,
               "code": "const state = window.testState;\nreturn cy\n  .then(() => state.onStartScenario(scenario, indexedSteps))\n  .then(() =>\n    resolveAndRunBeforeHooks.call(this, scenario.tags, state.feature.name)\n  )\n  .then(() =>\n    indexedSteps.forEach(step =>\n      stepTest.call(this, state, step, rowData)\n    )\n  )\n  .then(() =>\n    resolveAndRunAfterHooks.call(this, scenario.tags, state.feature.name)\n  )\n  .then(() => state.onFinishScenario(scenario));",
               "err": {},
-              "uuid": "fcedd7fb-5d0b-4159-bb2f-abd7c708ac32",
-              "parentUUID": "5d034a03-7272-4414-88cb-06a379dcb4c5",
+              "uuid": "ae4fa875-48ff-4924-a216-4fdfcd5876d0",
+              "parentUUID": "fe8db32b-07be-4fa1-8535-c9940d389a99",
               "isHook": false,
               "skipped": false
             }
           ],
           "suites": [],
           "passes": [
-            "82a16132-1a06-4d19-9c62-7dcaa4616179",
-            "fcedd7fb-5d0b-4159-bb2f-abd7c708ac32"
+            "d91efa03-332e-48f6-962e-0d2cf62dd296",
+            "ae4fa875-48ff-4924-a216-4fdfcd5876d0"
           ],
           "failures": [],
           "pending": [],
           "skipped": [],
-          "duration": 19517,
+          "duration": 25059,
           "root": false,
           "rootEmpty": false,
           "_timeout": 2000
